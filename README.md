@@ -9,6 +9,7 @@ A list of comprehensive LLM evaluation frameworks. Contributions welcome!
 | BigScience Evaluation | --- | https://github.com/bigscience-workshop/evaluation | --- | 28 | --- | --- |
 | Language Model Evaluation Harness | --- | https://github.com/EleutherAI/lm-evaluation-harness | [Evaluating Large Language Models (LLMs) with Eleuther AI](https://wandb.ai/wandb_gen/llm-evaluation/reports/Evaluating-Large-Language-Models-LLMs-with-Eleuther-AI--VmlldzoyOTI0MDQ3) [Evaluating LLMs](https://www.eleuther.ai/projects/large-language-model-evaluation) | 56 | --- | --- |
 | Scholar Evals | --- | [https://github.com/scholar-org/scholar-evals](https://github.com/scholar-org/scholar-evals) | --- | --- | --- | --- |
+| StructEval | 2025-05-26 | https://github.com/TIGER-AI-Lab/StructEval | [StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs](https://openreview.net/forum?id=buDwV7LUA7) | 2 suites (2,035 examples) | Structured-output generation and conversion across 18 formats | Apache-2.0 (code); MIT (dataset) |
 | Code Generation LM Evaluation Harness | --- | https://github.com/bigcode-project/bigcode-evaluation-harness | --- | 13 | --- | --- |
 | Chatbot Arena | --- | https://github.com/lm-sys/FastChat | --- | --- | --- | --- |
 | GLUE | --- | https://github.com/nyu-mll/jiant | --- | 11 | --- | --- |
